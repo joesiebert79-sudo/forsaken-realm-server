@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: quarter-mile-updates
+    runtime: node
+    plan: free
+    rootDir: update-server
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
